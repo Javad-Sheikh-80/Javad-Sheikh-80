@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/mohamed-javad-sheykh-8612b4250"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:Javadjr493@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:javadhr493@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
@@ -27,7 +27,7 @@ research replications, and trading strategy research.
 | Degree | Institution | Period | GPA |
 | :--- | :--- | :--- | :--- |
 | **MSc, Financial Management** | Khatam University – TIAS | 2025 – Present *(expected 2027)* | **18.5 / 20** |
-| **BSc, Financial Management** | Islamic Azad University, Qazvin Branch | 2019 – 2024 | 17 / 20 |
+| **BSc, Financial Management** | Islamic Azad University, Qazvin Branch | 2019 – 2024 | — |
 
 ---
 
