@@ -55,8 +55,7 @@ research replications, and trading strategy research.
 
 | Project | Description |
 | :--- | :--- |
-| **Equity Valuation** | Full valuation of a listed Iranian company |
-| **Research Replication** | *Curbing Shocks to Corporate Liquidity* — replication and presentation |
+| **[Corporate Refinancing Gap](https://github.com/Javad-Sheikh-80/corporate-refinancing-gap)** | Rebuilt Bloomberg's *"Pricey Refi"* chart from FRED data — 40 years of Baa yields, a rolling coupon proxy, and a 5/7/10-year robustness check |
 
 ---
 
